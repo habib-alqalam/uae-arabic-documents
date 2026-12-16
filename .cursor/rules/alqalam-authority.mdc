@@ -1,0 +1,12 @@
+---
+description: Al Qalam authority chain — SKILL.md, QOPS AGENTS.md, kernel typing-center
+alwaysApply: true
+---
+
+# Al Qalam agent pointers (uae-arabic-documents)
+
+1. Read root `AGENTS.md` and `SKILL.md` before changing Arabic PDF generation or verification.
+2. Capability bus law: https://github.com/habib-alqalam/qops/blob/main/AGENTS.md
+3. Mission / Typing Center runtime: https://github.com/habib-alqalam/agentic-work-kernel/blob/main/MASTER_PLAN.md and https://github.com/habib-alqalam/agentic-work-kernel/blob/main/kernel-v1/src/typing-center/README.md
+
+This repo is the Arabic PDF skill, not an orchestrator. No secrets or real customer PII in commits.
